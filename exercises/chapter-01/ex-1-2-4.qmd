@@ -64,7 +64,7 @@ For all $i, j \in \mathbb{N}$, if $i \not = j$, then $A_i \cap A_j = \emptyset$.
 Let $i, j \in \mathbb{N}$ and suppose that $i \not = j$.
 For the sake of contradiction, suppose that $A_i \cap A_j \not = \emptyset$.
 Let $n \in A_i \cap A_j$. It follows that $n \in A_i$ and $n \in A_j$, thus $n$ has $i$ prime factors and $j$ prime factors.
-However, this is a contradiction as the fundamental theorem of arithmetic as the prime factorzation of $n$ is no longer unique. 
+However, this contradicts the fundamental theorem of arithmetic as the prime factorzation of $n$ is no longer unique. 
 Therefore, $n$ does not exist, and it follows that $A_i \cap A_j = \emptyset$. 
 :::
 :::

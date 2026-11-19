@@ -13,4 +13,20 @@ Given a function $f$ and a subset $A$ of its domain, let $f(A)$ represent the ra
 
 ## Solution
 
+### (a)
+
+Let $x \in A$. Then, $0 \leq x$ and $x \leq 2$ and it follows that $0 \leq x^2$ and $x^2 \leq 2x \leq 4$, thus $x^2 \in [0, 4]$ and consequently $f(A) = [0,4]$.
+
+Let $x \in B$. Then, $1 \leq x$ and $x \leq 4$ and it follows that $1 \leq x \leq x^2$ and $x^2 \leq 4x \leq 16$, thus $x^2 \in [1,16]$ and consequently $f(B) = [1,16]$. 
+
+With $A \cap B = [1,2]$, we have that $f(A \cap B) = [1,4]$, and with $f(A) = [0,4]$ and $f(B) = [1,16]$, we have that $f(A) \cap f(B) = [1,4]$. Thus, $f(A \cap B) = f(A) \cap f(B)$ in this case.
+
+With $A \cup B = [0,4]$, we have that $f(A \cup B) = [0,16]$, and we have that $f(A) \cup f(B) = [0,16]$. Thus, $f(A \cup B) = f(A) \cup f(B)$ in this case as well.
+
+### (b)
+
 To be continued...
+
+### (c)
+
+### (d)
