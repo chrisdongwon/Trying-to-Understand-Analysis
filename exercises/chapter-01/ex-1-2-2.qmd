@@ -26,7 +26,11 @@ Suppose that $p > 0$. It then follows that an even integer $2^p$ is equal to an 
 
 Suppose that $p < 0$. It then follows that
 $$
-2^p = \frac{1}{2^{-p}} = (\frac{1}{2})^{-p}= 3^q
+\begin{align*}
+2^p &= \frac{1}{2^{-p}} \\
+&= (\frac{1}{2})^{-p} \\
+&= 3^q
+\end{align*}
 $$
 where $(\frac{1}{2})^{-p} < 1$ and $1 < 3^q$, thus $(\frac{1}{2})^{-p} \not = 3^q$, which is a contradiction. 
 

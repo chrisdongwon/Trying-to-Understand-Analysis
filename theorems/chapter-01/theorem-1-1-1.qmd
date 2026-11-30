@@ -35,7 +35,11 @@ $$
 
 and it follows that
 $$
-p^2 = (2k+1)^2 = 4k^2 + 4k + 1 = 2(2k^2 + 2k) + 1
+\begin{align*}
+p^2 &= (2k+1)^2 \\
+&= 4k^2 + 4k + 1 \\
+&= 2(2k^2 + 2k) + 1
+\end{align*}
 $$
 
 thus $p^2$ also has a remainder of $1$ when divided by $2$, and this implies that $p^2$ must be odd, i.e., not even. 
@@ -51,7 +55,11 @@ $$
 
 and it follows that
 $$
-p^2 = (2l)^2 = 4l^2 = 2q^2
+\begin{align*}
+p^2 &= (2l)^2 \\
+&= 4l^2 \\
+&= 2q^2
+\end{align*}
 $$
 
 and consequently we have that $2l^2 = q^2$.

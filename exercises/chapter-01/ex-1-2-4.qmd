@@ -29,7 +29,12 @@ Furthermore, we will also need to rely on the infinitude of primes to make our p
 
 Let us form partitions of $\mathbb{N}$ by grouping natural numbers with the same number of prime factors including multiplicity.
 
-Let $A_1 = \{1\} \cup \{p_1, p_2, \ldots\} = \{1, p_1, p_2, \ldots\}$ and for $i > 1$, let $A_i \subset \mathbb{N}$ such that
+Let $$
+\begin{align*}
+A_1 &= \{1\} \cup \{p_1, p_2, \ldots\} \\
+&= \{1, p_1, p_2, \ldots\}
+\end{align*}
+$$ and for $i > 1$, let $A_i \subset \mathbb{N}$ such that
 $$
 A_i = \{n \in \mathbb{N} : n = \prod_{j=1}^k p_j^{r_j} \text{ and } \sum_{j = 1}^{k} r_j = i\}
 $$
